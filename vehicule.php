@@ -21,7 +21,7 @@ class Vehicule {
         return $this->nomVehicule;
     }
     public function boost() {
-        return $this->vitesse + 50;
+        return $this->vitesse += 50;
     }
     public function plusRapide(object $voiture, object $moto) {
         if ($voiture->vitesse > $moto->vitesse) {
